@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs" />
+    <None Update="Content/test_room.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Content/l1_trust_issues.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Content/l2_greed_issues.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Content/l3_gravity_issues.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Content/l4_anger_issues.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Content/l5_skill_issue.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Remove="Icon.ico" />
+    <None Remove="Icon.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Icon.ico">
+      <LogicalName>Icon.ico</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Icon.bmp">
+      <LogicalName>Icon.bmp</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.6.1" />
+  </ItemGroup>
+</Project>

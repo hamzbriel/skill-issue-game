@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "test_room",
+  "displayNameKey": "test_room",
+  "theme": "test",
+  "tileSize": 16,
+  "widthTiles": 40,
+  "heightTiles": 12,
+  "spawnFeet": {
+    "x": 48,
+    "y": 160
+  },
+  "tileLayers": [
+    {
+      "id": "solid",
+      "kind": "collision",
+      "rows": [
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#......................................#",
+        "#.........#............................#",
+        "#......................................#",
+        "########################################",
+        "########################################"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "checkpoint_01",
+      "feet": {
+        "x": 320,
+        "y": 160
+      },
+      "trigger": {
+        "x": 312,
+        "y": 128,
+        "w": 16,
+        "h": 32
+      }
+    }
+  ],
+  "exit": {
+    "id": "exit_real",
+    "rect": {
+      "x": 560,
+      "y": 128,
+      "w": 16,
+      "h": 32
+    },
+    "isReal": true
+  },
+  "traps": [
+    {
+      "id": "fake_01",
+      "family": "fake_platform",
+      "trigger": {
+        "type": "on_player_land",
+        "rect": {
+          "x": 160,
+          "y": 128,
+          "w": 16,
+          "h": 16
+        }
+      },
+      "params": {
+        "warningSeconds": 0.35,
+        "collapseSeconds": 0.15
+      }
+    },
+    {
+      "id": "spikes_01",
+      "family": "hidden_spikes",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 368,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.3,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 400,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "block_01",
+      "family": "falling_block",
+      "trigger": {
+        "type": "on_proximity",
+        "rect": {
+          "x": 464,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "activeSeconds": 1.2,
+        "speed": 200,
+        "dropDistance": 112,
+        "hazardRect": {
+          "x": 496,
+          "y": 32,
+          "w": 16,
+          "h": 16
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+#begin brand/skill_issue_wordmark.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:brand/skill_issue_wordmark.png
+
+#begin ui/level_vignettes.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:ui/level_vignettes.png
+
+#begin ui/case_stamps.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:ui/case_stamps.png
+
+#begin ui/system_glyphs.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:ui/system_glyphs.png
+
+#begin actors/bob.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:actors/bob.png
+
+#begin fx/landing_dust.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:fx/landing_dust.png
+
+#begin fx/death_scraps.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:fx/death_scraps.png
+
+#begin world/tiles_mint_meadow.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/tiles_mint_meadow.png
+
+#begin world/bg_mint_meadow_far.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_mint_meadow_far.png
+
+#begin world/bg_mint_meadow_mid.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_mint_meadow_mid.png
+
+#begin traps/spike_strip.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/spike_strip.png
+
+#begin props/checkpoint.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:props/checkpoint.png
+
+#begin props/sign.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:props/sign.png
+
+#begin props/exit_pair.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:props/exit_pair.png
+
+#begin world/tiles_candy_pink.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/tiles_candy_pink.png
+
+#begin world/tiles_lavender_sky.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/tiles_lavender_sky.png
+
+#begin world/tiles_coral_danger.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/tiles_coral_danger.png
+
+#begin world/tiles_void_neon.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/tiles_void_neon.png
+
+#begin world/bg_void_neon_far.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_void_neon_far.png
+
+#begin world/bg_void_neon_mid.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_void_neon_mid.png
+
+#begin world/bg_coral_danger_far.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_coral_danger_far.png
+
+#begin world/bg_coral_danger_mid.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_coral_danger_mid.png
+
+#begin world/bg_lavender_sky_far.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_lavender_sky_far.png
+
+#begin world/bg_lavender_sky_mid.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_lavender_sky_mid.png
+
+#begin world/bg_candy_pink_far.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_candy_pink_far.png
+
+#begin world/bg_candy_pink_mid.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:world/bg_candy_pink_mid.png
+
+#begin props/coin_pair.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:props/coin_pair.png
+
+#begin traps/falling_block.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/falling_block.png
+
+#begin traps/charge_box.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/charge_box.png
+
+#begin traps/phantom_diver.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/phantom_diver.png
+
+#begin props/moving_platform.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:props/moving_platform.png
+
+#begin traps/rail_hazard.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/rail_hazard.png
+
+#begin traps/piston_head.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:traps/piston_head.png
+
+#begin fx/checkpoint_stamp.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:GenerateMipmaps=False
+/processorParam:TextureFormat=Color
+/build:fx/checkpoint_stamp.png
