@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "l5_skill_issue",
+  "displayNameKey": "level.l5.name",
+  "theme": "void_neon",
+  "tileSize": 16,
+  "widthTiles": 160,
+  "heightTiles": 12,
+  "spawnFeet": {
+    "x": 48,
+    "y": 160
+  },
+  "tileLayers": [
+    {
+      "id": "solid",
+      "kind": "collision",
+      "rows": [
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "#..............................................................................................................................................................#",
+        "################################################################################################################################################################",
+        "##########################################################################################################################################..####################"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "sign_l5_start",
+      "position": {
+        "x": 64,
+        "y": 110
+      },
+      "messageKey": "sign.l5.start"
+    },
+    {
+      "id": "sign_l5_clue",
+      "position": {
+        "x": 976,
+        "y": 110
+      },
+      "messageKey": "sign.l5.clue"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp_l5_final",
+      "feet": {
+        "x": 816,
+        "y": 160
+      },
+      "trigger": {
+        "x": 808,
+        "y": 128,
+        "w": 16,
+        "h": 32
+      }
+    },
+    {
+      "id": "l5_extended_checkpoint",
+      "feet": {
+        "x": 1904,
+        "y": 160
+      },
+      "trigger": {
+        "x": 1896,
+        "y": 128,
+        "w": 16,
+        "h": 32
+      }
+    }
+  ],
+  "exit": {
+    "id": "exit_l5_true",
+    "rect": {
+      "x": 2480,
+      "y": 128,
+      "w": 16,
+      "h": 32
+    },
+    "isReal": true
+  },
+  "traps": [
+    {
+      "id": "coin_l5_01",
+      "family": "fake_coin",
+      "trigger": {
+        "type": "on_proximity",
+        "rect": {
+          "x": 192,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 240,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "block_l5_01",
+      "family": "falling_block",
+      "trigger": {
+        "type": "on_proximity",
+        "rect": {
+          "x": 336,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "activeSeconds": 1.2,
+        "speed": 200,
+        "dropDistance": 112,
+        "hazardRect": {
+          "x": 400,
+          "y": 32,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "spikes_l5_01",
+      "family": "hidden_spikes",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 512,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.35,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 576,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "fake_l5_01",
+      "family": "fake_platform",
+      "trigger": {
+        "type": "on_player_land",
+        "rect": {
+          "x": 672,
+          "y": 160,
+          "w": 32,
+          "h": 16
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "collapseSeconds": 0.15
+      }
+    },
+    {
+      "id": "exit_l5_fake",
+      "family": "fake_exit",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 976,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {}
+    },
+    {
+      "id": "l5_extended_coin_1280",
+      "family": "fake_coin",
+      "trigger": {
+        "type": "on_proximity",
+        "rect": {
+          "x": 1280,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 1328,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "l5_extended_spikes_1488",
+      "family": "hidden_spikes",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 1488,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.35,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 1536,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "l5_extended_block_1696",
+      "family": "falling_block",
+      "trigger": {
+        "type": "on_proximity",
+        "rect": {
+          "x": 1696,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.4,
+        "activeSeconds": 1.2,
+        "speed": 200,
+        "dropDistance": 112,
+        "hazardRect": {
+          "x": 1760,
+          "y": 32,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "l5_extended_spikes_2016",
+      "family": "hidden_spikes",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 2016,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {
+        "warningSeconds": 0.35,
+        "activeSeconds": 1,
+        "hazardRect": {
+          "x": 2064,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "l5_extended_platform_2208",
+      "family": "fake_platform",
+      "trigger": {
+        "type": "on_player_land",
+        "rect": {
+          "x": 2208,
+          "y": 160,
+          "w": 32,
+          "h": 16
+        }
+      },
+      "params": {
+        "warningSeconds": 0.35,
+        "collapseSeconds": 0.15
+      }
+    },
+    {
+      "id": "l5_extended_fake_exit",
+      "family": "fake_exit",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 2352,
+          "y": 128,
+          "w": 16,
+          "h": 32
+        }
+      },
+      "params": {}
+    },
+    {
+      "id": "final_door_ram",
+      "family": "charge_box",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 2352,
+          "y": 96,
+          "w": 16,
+          "h": 64
+        }
+      },
+      "params": {
+        "warningSeconds": 0.24,
+        "activeSeconds": 0.62,
+        "distance": 128,
+        "hazardRect": {
+          "x": 2432,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "final_high_feint",
+      "family": "phantom_diver",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 1104,
+          "y": 64,
+          "w": 16,
+          "h": 96
+        }
+      },
+      "params": {
+        "warningSeconds": 0.19,
+        "activeSeconds": 0.44,
+        "distance": 64,
+        "dropDistance": 30,
+        "hazardRect": {
+          "x": 1176,
+          "y": 88,
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    {
+      "id": "final_low_interceptor",
+      "family": "phantom_diver",
+      "trigger": {
+        "type": "on_player_enter",
+        "rect": {
+          "x": 1168,
+          "y": 64,
+          "w": 16,
+          "h": 96
+        }
+      },
+      "params": {
+        "warningSeconds": 0.2,
+        "activeSeconds": 0.54,
+        "distance": 104,
+        "dropDistance": 18,
+        "hazardRect": {
+          "x": 1256,
+          "y": 126,
+          "w": 16,
+          "h": 16
+        }
+      }
+    }
+  ]
+}
