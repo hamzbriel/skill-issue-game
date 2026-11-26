@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "test_level",
+  "displayNameKey": "level.test.name",
+  "theme": "test",
+  "tileSize": 16,
+  "widthTiles": 8,
+  "heightTiles": 5,
+  "spawnFeet": { "x": 24, "y": 64 },
+  "tileLayers": [
+    { "id": "solid", "kind": "collision", "rows": ["........", "........", "........", "........", "########"] }
+  ],
+  "checkpoints": [
+    { "id": "cp_01", "feet": { "x": 48, "y": 64 }, "trigger": { "x": 40, "y": 32, "w": 16, "h": 32 } }
+  ],
+  "exit": { "id": "exit_real", "rect": { "x": 96, "y": 32, "w": 16, "h": 32 }, "isReal": true },
+  "traps": [
+    { "id": "trap_01", "family": "fake_platform", "trigger": { "type": "on_player_land", "rect": { "x": 64, "y": 64, "w": 16, "h": 16 } }, "params": { "warningSeconds": 0.25, "collapseSeconds": 0.15 }, "messageKey": "sarcasm.trap.fake_platform" }
+  ]
+}
